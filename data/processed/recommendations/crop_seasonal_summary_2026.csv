@@ -1,0 +1,7 @@
+crop,crop_type,current_month,plant_now_eligible,planting_status,calendar_compatible,current_window,current_window_start,current_window_end,next_window_start_month,next_window_end_month,next_window_year,next_window_label,next_season_name,rainfall_score_mean,rainfall_label,temperature_score,temperature_label,agronomic_score_mean,seasonal_score_mean,climate_status,evidence_completeness,observed_months
+maize,annual,9,False,OUTSIDE_WINDOW,False,None,,,10,11,2026,Oct-Nov 2026,rabi,0.3636750876903534,CLIMATOLOGY,1.0,CLIMATOLOGY,0.7609356641769409,0.5973831415176392,MARGINAL,8/12,8
+groundnut,annual,9,False,OUTSIDE_WINDOW,False,None,,,10,11,2026,Oct-Nov 2026,rabi,0.41562846302986145,CLIMATOLOGY,1.0,CLIMATOLOGY,0.6219847202301025,0.5712839365005493,MARGINAL,8/12,8
+cotton,annual,9,False,OUTSIDE_WINDOW,False,None,,,10,11,2026,Oct-Nov 2026,rabi,0.29093995690345764,CLIMATOLOGY,1.0,CLIMATOLOGY,0.6163860559463501,0.5321977734565735,MARGINAL,8/12,8
+sorghum,annual,9,False,OUTSIDE_WINDOW,False,None,,,7,7,2027,Jul 2027,kharif,0.48489996790885925,CLIMATOLOGY,0.9454705882352942,CLIMATOLOGY,0.6774550676345825,0.597800612449646,MARGINAL,8/12,8
+rice,annual,9,False,OUTSIDE_WINDOW,False,None,,,10,11,2026,Oct-Nov 2026,rabi,0.1818375438451767,CLIMATOLOGY,1.0,CLIMATOLOGY,0.5923990607261658,0.4922710359096527,MARGINAL,8/12,8
+coconut,perennial,9,True,IN_WINDOW,True,Jun-Sep 2026,6.0,9.0,6,9,2027,Jun-Sep 2027,perennial,0.16163332760334015,CLIMATOLOGY,1.0,CLIMATOLOGY,0.7156112194061279,0.6631733775138855,MARGINAL,8/12,8

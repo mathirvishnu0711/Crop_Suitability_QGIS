@@ -1,0 +1,1427 @@
+{
+  "overall_status": "FAIL",
+  "expected": {
+    "crs": "EPSG:32643",
+    "pixel_size": "250m",
+    "dimensions": [
+      281,
+      526
+    ],
+    "bounds": [
+      680750.0,
+      1130250.0,
+      751000.0,
+      1261750.0
+    ]
+  },
+  "results": [
+    {
+      "file": "aspect_30m.tif",
+      "crs_match": true,
+      "size_match": false,
+      "bounds_match": false,
+      "pixel_match": false,
+      "passed": false
+    },
+    {
+      "file": "eastness_30m.tif",
+      "crs_match": true,
+      "size_match": false,
+      "bounds_match": false,
+      "pixel_match": false,
+      "passed": false
+    },
+    {
+      "file": "eastness_mean_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "elevation_30m.tif",
+      "crs_match": true,
+      "size_match": false,
+      "bounds_match": false,
+      "pixel_match": false,
+      "passed": false
+    },
+    {
+      "file": "elevation_mean_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "elevation_std_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "northness_30m.tif",
+      "crs_match": true,
+      "size_match": false,
+      "bounds_match": false,
+      "pixel_match": false,
+      "passed": false
+    },
+    {
+      "file": "northness_mean_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "slope_30m.tif",
+      "crs_match": true,
+      "size_match": false,
+      "bounds_match": false,
+      "pixel_match": false,
+      "passed": false
+    },
+    {
+      "file": "slope_max_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "slope_mean_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "soil_bulk_density_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "soil_cec_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "soil_clay_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "soil_nitrogen_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "soil_ph_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "soil_sand_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "soil_silt_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "soil_soc_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_01_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_02_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_03_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_04_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_05_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_06_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_07_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_08_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_09_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_10_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_11_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2015_12_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_01_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_02_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_03_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_04_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_05_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_06_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_07_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_08_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_09_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_10_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_11_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2016_12_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_01_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_02_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_03_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_04_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_05_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_06_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_07_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_08_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_09_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_10_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_11_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2017_12_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_01_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_02_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_03_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_04_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_05_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_06_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_07_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_08_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_09_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_10_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_11_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2018_12_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_01_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_02_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_03_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_04_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_05_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_06_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_07_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_08_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_09_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_10_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_11_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2019_12_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_01_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_02_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_03_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_04_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_05_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_06_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_07_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_08_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_09_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_10_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_11_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2020_12_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_01_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_02_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_03_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_04_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_05_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_06_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_07_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_08_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_09_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_10_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_11_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2021_12_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_01_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_02_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_03_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_04_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_05_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_06_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_07_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_08_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_09_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_10_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_11_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2022_12_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_01_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_02_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_03_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_04_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_05_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_06_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_07_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_08_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_09_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_10_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_11_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2023_12_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_01_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_02_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_03_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_04_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_05_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_06_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_07_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_08_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_09_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_10_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_11_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "chirps_2024_12_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_annual_cv_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_annual_mean_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_annual_std_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_2015_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_2016_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_2017_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_2018_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_2019_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_2020_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_2021_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_2022_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_2023_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_2024_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_jun_sep_avg_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_apr_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_aug_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_dec_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_feb_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_jan_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_jul_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_jun_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_mar_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_may_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_nov_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_oct_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_mean_sep_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_2015_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_2016_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_2017_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_2018_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_2019_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_2020_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_2021_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_2022_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_2023_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_2024_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    },
+    {
+      "file": "rainfall_oct_dec_avg_250m.tif",
+      "crs_match": true,
+      "size_match": true,
+      "bounds_match": true,
+      "pixel_match": true,
+      "passed": true
+    }
+  ]
+}

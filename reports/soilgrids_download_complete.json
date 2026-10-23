@@ -1,0 +1,54 @@
+{
+  "date": "2026-09-13T15:01:25.007269",
+  "depth": "0-5cm",
+  "quantile": "Q0.5",
+  "bbox": {
+    "min_lon": 76.6474,
+    "min_lat": 10.2087,
+    "max_lon": 77.169,
+    "max_lat": 11.3968
+  },
+  "downloaded": {
+    "phh2o": {
+      "file": "C:\\Users\\mathi\\Documents\\Default Project\\crop_suitability_coimbatore\\data\\raw\\soil\\soilgrids_phh2o_0_5cm.tif",
+      "name": "Soil pH",
+      "size_kb": 54.4697265625
+    },
+    "nitrogen": {
+      "file": "C:\\Users\\mathi\\Documents\\Default Project\\crop_suitability_coimbatore\\data\\raw\\soil\\soilgrids_nitrogen_0_5cm.tif",
+      "name": "Total Nitrogen (g/kg)",
+      "size_kb": 91.64453125
+    },
+    "soc": {
+      "file": "C:\\Users\\mathi\\Documents\\Default Project\\crop_suitability_coimbatore\\data\\raw\\soil\\soilgrids_soc_0_5cm.tif",
+      "name": "Soil Organic Carbon (g/kg)",
+      "size_kb": 115.96484375
+    },
+    "sand": {
+      "file": "C:\\Users\\mathi\\Documents\\Default Project\\crop_suitability_coimbatore\\data\\raw\\soil\\soilgrids_sand_0_5cm.tif",
+      "name": "Sand content (%)",
+      "size_kb": 112.18359375
+    },
+    "silt": {
+      "file": "C:\\Users\\mathi\\Documents\\Default Project\\crop_suitability_coimbatore\\data\\raw\\soil\\soilgrids_silt_0_5cm.tif",
+      "name": "Silt content (%)",
+      "size_kb": 105.1396484375
+    },
+    "clay": {
+      "file": "C:\\Users\\mathi\\Documents\\Default Project\\crop_suitability_coimbatore\\data\\raw\\soil\\soilgrids_clay_0_5cm.tif",
+      "name": "Clay content (%)",
+      "size_kb": 107.78515625
+    },
+    "cec": {
+      "file": "C:\\Users\\mathi\\Documents\\Default Project\\crop_suitability_coimbatore\\data\\raw\\soil\\soilgrids_cec_0_5cm.tif",
+      "name": "Cation Exchange Capacity (cmol/kg)",
+      "size_kb": 95.2861328125
+    },
+    "bdod": {
+      "file": "C:\\Users\\mathi\\Documents\\Default Project\\crop_suitability_coimbatore\\data\\raw\\soil\\soilgrids_bdod_0_5cm.tif",
+      "name": "Bulk Density (cg/cm\u00b3)",
+      "size_kb": 65.6494140625
+    }
+  },
+  "errors": []
+}

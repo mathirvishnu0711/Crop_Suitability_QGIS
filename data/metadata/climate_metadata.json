@@ -1,0 +1,22 @@
+{
+  "dataset": "NASA POWER Monthly Climate",
+  "provider": "NASA POWER",
+  "url": "https://power.larc.nasa.gov/",
+  "location": {
+    "lat": 11.15,
+    "lon": 76.95
+  },
+  "variables": [
+    "T2M",
+    "T2M_MAX",
+    "T2M_MIN",
+    "PRECTOTCORR",
+    "RH2M",
+    "ALLSKY_SFC_SW_DWN"
+  ],
+  "resolution": "0.5 x 0.625 degrees",
+  "temporal_range": "201501 to 202413",
+  "records": 130,
+  "download_date": "2026-09-13T14:31:32.945410",
+  "status": "DOWNLOADED"
+}

@@ -1,0 +1,32 @@
+feature_name,original_dataset,provider,native_resolution,original_crs,units,processing,resampling,derived_or_direct,analysis_resolution,analysis_crs,limitations
+elevation_mean,Copernicus GLO-30,ESA,~30m,EPSG:4326,meters,Mean aggregation to 250m,bilinear,derived,250m,EPSG:32643,DSM includes vegetation/buildings
+elevation_std,Copernicus GLO-30,ESA,~30m,EPSG:4326,meters,Std aggregation to 250m,bilinear,derived,250m,EPSG:32643,Terrain roughness proxy
+slope_mean,Copernicus GLO-30,ESA,~30m,EPSG:32643,degrees,"Slope from DEM, mean aggregation",bilinear,derived,250m,EPSG:32643,Calculated in projected CRS (meters)
+slope_max,Copernicus GLO-30,ESA,~30m,EPSG:32643,degrees,"Slope from DEM, max aggregation",bilinear,derived,250m,EPSG:32643,Max slope per 250m cell
+eastness_mean,Copernicus GLO-30,ESA,~30m,EPSG:32643,unitless,"sin(aspect), mean aggregation",bilinear,derived,250m,EPSG:32643,East-facing slope component
+northness_mean,Copernicus GLO-30,ESA,~30m,EPSG:32643,unitless,"cos(aspect), mean aggregation",bilinear,derived,250m,EPSG:32643,North-facing slope component
+soil_ph,SoilGrids 250m,ISRIC,~250m,EPSG:4326,pH,"Q0.5 median, ×0.1 scaling",bilinear,direct,250m,EPSG:32643,0-5cm depth only
+soil_nitrogen,SoilGrids 250m,ISRIC,~250m,EPSG:4326,g/kg,"Q0.5 median, ×0.01 scaling",bilinear,direct,250m,EPSG:32643,0-5cm depth only
+soil_soc,SoilGrids 250m,ISRIC,~250m,EPSG:4326,g/kg,"Q0.5 median, ×0.1 scaling",bilinear,direct,250m,EPSG:32643,0-5cm depth only
+soil_sand,SoilGrids 250m,ISRIC,~250m,EPSG:4326,%,"Q0.5 median, ×0.1 scaling",bilinear,direct,250m,EPSG:32643,0-5cm depth only
+soil_silt,SoilGrids 250m,ISRIC,~250m,EPSG:4326,%,"Q0.5 median, ×0.1 scaling",bilinear,direct,250m,EPSG:32643,0-5cm depth only
+soil_clay,SoilGrids 250m,ISRIC,~250m,EPSG:4326,%,"Q0.5 median, ×0.1 scaling",bilinear,direct,250m,EPSG:32643,0-5cm depth only
+soil_cec,SoilGrids 250m,ISRIC,~250m,EPSG:4326,cmol/kg,"Q0.5 median, ×0.1 scaling",bilinear,direct,250m,EPSG:32643,0-5cm depth only
+soil_bulk_density,SoilGrids 250m,ISRIC,~250m,EPSG:4326,g/cm³,"Q0.5 median, ×0.01 scaling",bilinear,direct,250m,EPSG:32643,0-5cm depth only
+rainfall_mean_jan,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,JAN climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_feb,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,FEB climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_mar,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,MAR climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_apr,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,APR climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_may,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,MAY climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_jun,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,JUN climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_jul,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,JUL climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_aug,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,AUG climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_sep,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,SEP climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_oct,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,OCT climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_nov,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,NOV climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_mean_dec,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/month,DEC climatology mean (2015-2024),bilinear,derived,250m,EPSG:32643,"Native ~5.5km, not true 250m data"
+rainfall_annual_mean,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/year,10-year annual mean (2015-2024),bilinear,derived,250m,EPSG:32643,Native ~5.5km
+rainfall_annual_std,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm/year,10-year annual std (2015-2024),bilinear,derived,250m,EPSG:32643,Native ~5.5km
+rainfall_annual_cv,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,%,Coefficient of variation,bilinear,derived,250m,EPSG:32643,Native ~5.5km
+rainfall_jun_sep,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm,Kharif season mean,bilinear,derived,250m,EPSG:32643,Native ~5.5km
+rainfall_oct_dec,CHIRPS v2.0,UCSB Climate Hazards Center,~5.5km,EPSG:4326,mm,Rabi season mean,bilinear,derived,250m,EPSG:32643,Native ~5.5km

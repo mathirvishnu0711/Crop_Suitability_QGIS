@@ -1,0 +1,40 @@
+{
+  "date": "2026-09-13T15:00:11.916558",
+  "depth": "0-5cm",
+  "quantile": "Q0.5",
+  "downloaded": {},
+  "errors": [
+    {
+      "property": "phh2o",
+      "error": "HTTP 400"
+    },
+    {
+      "property": "nitrogen",
+      "error": "HTTP 400"
+    },
+    {
+      "property": "soc",
+      "error": "HTTP 400"
+    },
+    {
+      "property": "sand",
+      "error": "HTTP 400"
+    },
+    {
+      "property": "silt",
+      "error": "HTTP 400"
+    },
+    {
+      "property": "clay",
+      "error": "HTTP 400"
+    },
+    {
+      "property": "cec",
+      "error": "HTTP 400"
+    },
+    {
+      "property": "bdod",
+      "error": "HTTP 400"
+    }
+  ]
+}

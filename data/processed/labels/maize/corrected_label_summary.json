@@ -1,0 +1,20 @@
+{
+  "maize_fraction": {
+    "min": 0.0,
+    "max": 0.7791005373001099,
+    "mean": 0.00047480815555900335,
+    "cells_gt0": 831
+  },
+  "confidence": {
+    "min": 1.0,
+    "max": 83.0,
+    "mean": 23.054494857788086,
+    "p50": NaN,
+    "p90": NaN
+  },
+  "area_crosscheck": {
+    "official_ha": 18578.0,
+    "worldcereal_any_maize_ha": 5193.75,
+    "worldcereal_sum_fractions_ha": 223.53671264648438
+  }
+}

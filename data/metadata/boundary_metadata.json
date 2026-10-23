@@ -1,0 +1,23 @@
+{
+  "dataset": "Coimbatore District Administrative Boundary",
+  "source": "GADM 4.1 (UC Davis)",
+  "source_url": "https://gadm.org/",
+  "download_url": "https://geodata.ucdavis.edu/gadm/gadm4.1/gpkg/gadm41_IND.gpkg",
+  "format": "GeoJSON",
+  "crs": "EPSG:4326",
+  "feature_count": 1,
+  "district_name": "Coimbatore",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "bbox": {
+    "minx": 76.6473922730001,
+    "miny": 10.208650590000161,
+    "maxx": 77.16899108900009,
+    "maxy": 11.396809579000035
+  },
+  "area_sq_km": 3983.4,
+  "invalid_geometries": 0,
+  "download_date": "2026-09-13T14:04:30.289177",
+  "license": "Open Data (GADM)",
+  "status": "VALIDATED"
+}

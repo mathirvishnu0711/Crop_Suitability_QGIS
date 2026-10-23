@@ -1,0 +1,50 @@
+{
+  "dataset": "Coimbatore Crop Calendar",
+  "source": "Tamil Nadu Agricultural University (TNAU)",
+  "source_url": "https://agritech.tnau.ac.in/",
+  "crops_covered": 19,
+  "seasons_covered": [
+    "Kharif",
+    "Rabi",
+    "Summer",
+    "Perennial",
+    "Year-round"
+  ],
+  "entries": 25,
+  "crops": [
+    "Rice",
+    "Maize",
+    "Cotton",
+    "Groundnut",
+    "Jowar (Sorghum)",
+    "Turmeric",
+    "Sugarcane",
+    "Sesamum (Gingelly)",
+    "Coconut",
+    "Banana",
+    "Vegetables (General)",
+    "Onion",
+    "Tomato",
+    "Chili",
+    "Brinjal (Eggplant)",
+    "Beans (French/Cluster)",
+    "Black Gram (Urad)",
+    "Green Gram (Moong)",
+    "Castor"
+  ],
+  "data_compiled_from": [
+    "TNAU Agritech Portal",
+    "Tamil Nadu Agricultural University crop recommendations",
+    "ICAR crop production guidelines",
+    "Published agricultural research papers"
+  ],
+  "notes": [
+    "Crop calendar based on TNAU recommendations for Tamil Nadu",
+    "Sowing windows may vary based on monsoon onset",
+    "Duration represents typical range under normal conditions",
+    "Soil preferences are general guidelines",
+    "Coimbatore-specific adaptations noted where available"
+  ],
+  "download_date": "2026-09-13T14:18:29.937926",
+  "status": "COMPILED"
+}

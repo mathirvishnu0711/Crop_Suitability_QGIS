@@ -1,0 +1,20 @@
+{
+  "dataset": "Climate Data - Coimbatore",
+  "download_date": "2026-09-13T14:31:06.240248",
+  "chirps": {
+    "files": 10,
+    "years": "2015-2024",
+    "resolution": "0.05 degrees (~5.5km)"
+  },
+  "nasa_power": {
+    "variables": [
+      "T2M",
+      "T2M_MAX",
+      "T2M_MIN",
+      "PRECTOTCORR"
+    ],
+    "years": "2015-2024",
+    "resolution": "0.5 x 0.625 degrees (~50km)"
+  },
+  "status": "DOWNLOADED"
+}

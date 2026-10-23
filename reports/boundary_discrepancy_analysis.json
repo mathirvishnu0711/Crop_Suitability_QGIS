@@ -1,0 +1,30 @@
+{
+  "gadm_area_sq_km": 3820.0,
+  "official_area_sq_km": 4723,
+  "discrepancy_sq_km": 903.0,
+  "discrepancy_pct": 19.1,
+  "official_taluks_count": 11,
+  "official_taluks": [
+    "Annur",
+    "Coimbatore North",
+    "Coimbatore South",
+    "Kinathukadavu",
+    "Madukkarai",
+    "Mettupalayam",
+    "Perur",
+    "Pollachi",
+    "Sulur",
+    "Valparai",
+    "Anamalai"
+  ],
+  "gadm_taluk_count": 3,
+  "analysis": [
+    "GADM 4.1 boundary area (3,820 sq km) is 19.1% smaller than official area (4,723 sq km)",
+    "Official Coimbatore District has 11 taluks as per government sources",
+    "GADM may be using an older or simplified boundary definition",
+    "The discrepancy is significant and should be documented",
+    "For this project, we will use the GADM boundary but document the limitation",
+    "Alternative: Download Census 2011 boundary from datameet or Census portal"
+  ],
+  "recommendation": "Use GADM boundary with documented area discrepancy"
+}

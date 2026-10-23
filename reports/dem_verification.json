@@ -1,0 +1,28 @@
+{
+  "file": "coimbatore_dem_aws_terrain.tif",
+  "crs": "EPSG:4326",
+  "size": [
+    256,
+    256
+  ],
+  "resolution_deg": [
+    0.00203749999999997,
+    0.0046410156250000015
+  ],
+  "bounds": [
+    76.6474,
+    10.2087,
+    77.169,
+    11.3968
+  ],
+  "nodata": NaN,
+  "statistics": {
+    "min": 44.0,
+    "max": 2525.0,
+    "mean": 1806.8,
+    "median": 1880.0,
+    "std": 450.9,
+    "valid_pct": 100.0
+  },
+  "assessment": "SUSPICIOUS_HIGH_MEAN"
+}

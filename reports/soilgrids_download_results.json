@@ -1,0 +1,112 @@
+{
+  "download_date": "2026-09-13T14:56:14.596755",
+  "bounding_box": {
+    "min_lon": 76.6474,
+    "min_lat": 10.2087,
+    "max_lon": 77.169,
+    "max_lat": 11.3968
+  },
+  "wcs_endpoint": "https://maps.isric.org/mapserv",
+  "quantile": "Q0.5",
+  "downloaded": {},
+  "errors": [
+    {
+      "property": "phh2o",
+      "depth": "0-5cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "phh2o",
+      "depth": "5-15cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "nitrogen",
+      "depth": "0-5cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "nitrogen",
+      "depth": "5-15cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "soc",
+      "depth": "0-5cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "soc",
+      "depth": "5-15cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "sand",
+      "depth": "0-5cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "sand",
+      "depth": "5-15cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "silt",
+      "depth": "0-5cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "silt",
+      "depth": "5-15cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "clay",
+      "depth": "0-5cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "clay",
+      "depth": "5-15cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "cec",
+      "depth": "0-5cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "cec",
+      "depth": "5-15cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "bdod",
+      "depth": "0-5cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    },
+    {
+      "property": "bdod",
+      "depth": "5-15cm",
+      "error": "Not TIFF response",
+      "response_preview": "<HTML>\n<HEAD><TITLE>MapServer Message</TITLE></HEAD>\n<BODY BGCOLOR=\"#FFFFFF\">\nmsLoadMap(): Unable to access file. (/map/soilgrids.map)\n</BODY></HTML>"
+    }
+  ],
+  "total_downloaded": 0,
+  "total_errors": 16
+}

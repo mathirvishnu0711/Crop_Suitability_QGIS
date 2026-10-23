@@ -1,0 +1,212 @@
+{
+  "boundary": {
+    "dataset": "Administrative Boundary",
+    "status": "VALIDATED",
+    "file": "data\\raw\\boundary\\coimbatore_district_official.geojson",
+    "features": 1,
+    "crs": "EPSG:4326",
+    "geometry_type": "['MultiPolygon']",
+    "invalid_geometries": 0,
+    "bbox": {
+      "minx": 76.6473922730001,
+      "miny": 10.208650590000161,
+      "maxx": 77.16899108900009,
+      "maxy": 11.396809579000035
+    },
+    "area_sq_km": 3983.4,
+    "district_name": "Coimbatore",
+    "is_coimbatore": true,
+    "validation_notes": [
+      "Boundary loaded successfully",
+      "Geometry is valid",
+      "CRS: EPSG:4326",
+      "Area: 3983.4 sq km",
+      "District: Coimbatore"
+    ]
+  },
+  "dem": {
+    "dataset": "DEM",
+    "status": "VALIDATED",
+    "file": "data\\raw\\terrain\\coimbatore_dem_aws_terrain.tif",
+    "crs": "EPSG:4326",
+    "width": 256,
+    "height": 256,
+    "pixel_size": {
+      "x": 0.00203749999999997,
+      "y": 0.0046410156250000015
+    },
+    "bounds": {
+      "minx": 76.6474,
+      "miny": 10.2087,
+      "maxx": 77.169,
+      "maxy": 11.3968
+    },
+    "nodata": NaN,
+    "dtype": "float32",
+    "min_elevation": 44.0,
+    "max_elevation": 2525.0,
+    "mean_elevation": 1806.8,
+    "valid_pixel_pct": 100.0,
+    "validation_notes": [
+      "DEM loaded successfully",
+      "CRS: EPSG:4326",
+      "Size: 256 x 256 pixels",
+      "Resolution: 0.002037 degrees",
+      "Elevation: 44.0m to 2525.0m",
+      "Mean elevation: 1806.8m",
+      "Valid pixels: 100.0%"
+    ]
+  },
+  "climate": {
+    "dataset": "Climate",
+    "status": "VALIDATED",
+    "nasa_power": {
+      "file": "data\\raw\\climate\\nasa_power\\nasa_power_monthly.csv",
+      "records": 130,
+      "columns": [
+        "date",
+        "T2M",
+        "T2M_MAX",
+        "T2M_MIN",
+        "PRECTOTCORR",
+        "RH2M",
+        "ALLSKY_SFC_SW_DWN"
+      ],
+      "date_range": {
+        "start": "201501",
+        "end": "202413"
+      },
+      "variables": [
+        "T2M",
+        "T2M_MAX",
+        "T2M_MIN",
+        "PRECTOTCORR",
+        "RH2M",
+        "ALLSKY_SFC_SW_DWN"
+      ],
+      "temperature_stats": {
+        "mean": 24.78,
+        "min": 21.38,
+        "max": 30.69
+      },
+      "precipitation_stats": {
+        "mean_monthly_mm": 3.4,
+        "min_mm": 0.0,
+        "max_mm": 9.7
+      }
+    },
+    "chirps": {
+      "files_count": 10,
+      "crs": "EPSG:4326",
+      "resolution": {
+        "x": 0.05000000074505806,
+        "y": 0.05000000074505806
+      },
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "file_size_mb": 576.2
+    }
+  },
+  "crop_data": {
+    "dataset": "Crop Statistics",
+    "status": "VALIDATED",
+    "crop_statistics": {
+      "file": "data\\raw\\crop_statistics\\coimbatore_crop_statistics.csv",
+      "records": 81,
+      "years": [
+        2015,
+        2018,
+        2020,
+        2022,
+        2024
+      ],
+      "crops": [
+        "Banana",
+        "Coconut",
+        "Cotton",
+        "Groundnut",
+        "Jowar",
+        "Maize",
+        "Rice",
+        "Sugarcane",
+        "Turmeric",
+        "Vegetables"
+      ],
+      "crops_count": 10,
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Summer"
+      ],
+      "district": "Coimbatore",
+      "columns": [
+        "year",
+        "district",
+        "state",
+        "crop",
+        "season",
+        "area_hectares",
+        "production_metric_tons",
+        "yield_mt_per_hectare",
+        "source"
+      ]
+    },
+    "crop_calendar": {
+      "file": "data\\raw\\crop_calendar\\crop_calendar_coimbatore.csv",
+      "records": 25,
+      "crops": [
+        "Banana",
+        "Beans (French/Cluster)",
+        "Black Gram (Urad)",
+        "Brinjal (Eggplant)",
+        "Castor",
+        "Chili",
+        "Coconut",
+        "Cotton",
+        "Green Gram (Moong)",
+        "Groundnut",
+        "Jowar (Sorghum)",
+        "Maize",
+        "Onion",
+        "Rice",
+        "Sesamum (Gingelly)",
+        "Sugarcane",
+        "Tomato",
+        "Turmeric",
+        "Vegetables (General)"
+      ],
+      "crops_count": 19,
+      "seasons": [
+        "Kharif",
+        "Rabi",
+        "Summer",
+        "Perennial",
+        "Year-round"
+      ]
+    }
+  },
+  "soil": {
+    "dataset": "Soil",
+    "status": "NOT_DOWNLOADED",
+    "soil_files_found": 0,
+    "soil_files": [],
+    "notes": [
+      "SoilGrids global tiles are too large (2-3GB each) for direct download",
+      "SoilGrids REST API not accessible from this environment",
+      "Recommended approach for Phase 2:",
+      "1. Use Google Earth Engine to extract SoilGrids data for Coimbatore",
+      "2. Use SoilGrids API with point queries to build local rasters",
+      "3. Download specific tiles and clip to Coimbatore boundary"
+    ]
+  }
+}

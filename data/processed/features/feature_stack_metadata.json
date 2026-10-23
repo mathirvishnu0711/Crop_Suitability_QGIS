@@ -1,0 +1,326 @@
+{
+  "grid": {
+    "crs": "EPSG:32643",
+    "pixel_size_m": 250,
+    "rows": 526,
+    "columns": 281,
+    "bounds": {
+      "xmin": 680750.0,
+      "ymin": 1130250.0,
+      "xmax": 751000.0,
+      "ymax": 1261750.0
+    }
+  },
+  "bands": [
+    {
+      "band_number": 1,
+      "feature_name": "elevation_mean",
+      "source": "Copernicus GLO-30 DEM",
+      "native_source_resolution": "~30m",
+      "analysis_resolution": "250m",
+      "units": "meters",
+      "processing_method": "mean aggregation",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 2,
+      "feature_name": "elevation_std",
+      "source": "Copernicus GLO-30 DEM",
+      "native_source_resolution": "~30m",
+      "analysis_resolution": "250m",
+      "units": "meters",
+      "processing_method": "std aggregation",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 3,
+      "feature_name": "slope_mean",
+      "source": "Copernicus GLO-30 DEM",
+      "native_source_resolution": "~30m",
+      "analysis_resolution": "250m",
+      "units": "degrees",
+      "processing_method": "mean aggregation",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 4,
+      "feature_name": "slope_max",
+      "source": "Copernicus GLO-30 DEM",
+      "native_source_resolution": "~30m",
+      "analysis_resolution": "250m",
+      "units": "degrees",
+      "processing_method": "max aggregation",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 5,
+      "feature_name": "eastness_mean",
+      "source": "Copernicus GLO-30 DEM",
+      "native_source_resolution": "~30m",
+      "analysis_resolution": "250m",
+      "units": "unitless",
+      "processing_method": "sin(aspect) mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 6,
+      "feature_name": "northness_mean",
+      "source": "Copernicus GLO-30 DEM",
+      "native_source_resolution": "~30m",
+      "analysis_resolution": "250m",
+      "units": "unitless",
+      "processing_method": "cos(aspect) mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 7,
+      "feature_name": "soil_ph",
+      "source": "ISRIC SoilGrids",
+      "native_source_resolution": "~250m",
+      "analysis_resolution": "250m",
+      "units": "pH",
+      "processing_method": "\u00d70.1 scaling",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 8,
+      "feature_name": "soil_nitrogen",
+      "source": "ISRIC SoilGrids",
+      "native_source_resolution": "~250m",
+      "analysis_resolution": "250m",
+      "units": "g/kg",
+      "processing_method": "\u00d70.01 scaling",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 9,
+      "feature_name": "soil_soc",
+      "source": "ISRIC SoilGrids",
+      "native_source_resolution": "~250m",
+      "analysis_resolution": "250m",
+      "units": "g/kg",
+      "processing_method": "\u00d70.1 scaling",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 10,
+      "feature_name": "soil_sand",
+      "source": "ISRIC SoilGrids",
+      "native_source_resolution": "~250m",
+      "analysis_resolution": "250m",
+      "units": "%",
+      "processing_method": "\u00d70.1 scaling",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 11,
+      "feature_name": "soil_silt",
+      "source": "ISRIC SoilGrids",
+      "native_source_resolution": "~250m",
+      "analysis_resolution": "250m",
+      "units": "%",
+      "processing_method": "\u00d70.1 scaling",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 12,
+      "feature_name": "soil_clay",
+      "source": "ISRIC SoilGrids",
+      "native_source_resolution": "~250m",
+      "analysis_resolution": "250m",
+      "units": "%",
+      "processing_method": "\u00d70.1 scaling",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 13,
+      "feature_name": "soil_cec",
+      "source": "ISRIC SoilGrids",
+      "native_source_resolution": "~250m",
+      "analysis_resolution": "250m",
+      "units": "cmol/kg",
+      "processing_method": "\u00d70.1 scaling",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 14,
+      "feature_name": "soil_bulk_density",
+      "source": "ISRIC SoilGrids",
+      "native_source_resolution": "~250m",
+      "analysis_resolution": "250m",
+      "units": "g/cm\u00b3",
+      "processing_method": "\u00d70.01 scaling",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 15,
+      "feature_name": "rainfall_mean_jan",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 16,
+      "feature_name": "rainfall_mean_feb",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 17,
+      "feature_name": "rainfall_mean_mar",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 18,
+      "feature_name": "rainfall_mean_apr",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 19,
+      "feature_name": "rainfall_mean_may",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 20,
+      "feature_name": "rainfall_mean_jun",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 21,
+      "feature_name": "rainfall_mean_jul",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 22,
+      "feature_name": "rainfall_mean_aug",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 23,
+      "feature_name": "rainfall_mean_sep",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 24,
+      "feature_name": "rainfall_mean_oct",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 25,
+      "feature_name": "rainfall_mean_nov",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 26,
+      "feature_name": "rainfall_mean_dec",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/month",
+      "processing_method": "climatology mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 27,
+      "feature_name": "rainfall_annual_mean",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/year",
+      "processing_method": "10-year mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 28,
+      "feature_name": "rainfall_annual_std",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm/year",
+      "processing_method": "10-year std",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 29,
+      "feature_name": "rainfall_annual_cv",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "%",
+      "processing_method": "CV = std/mean\u00d7100",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 30,
+      "feature_name": "rainfall_jun_sep",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm",
+      "processing_method": "Kharif sum mean",
+      "resampling_method": "bilinear"
+    },
+    {
+      "band_number": 31,
+      "feature_name": "rainfall_oct_dec",
+      "source": "CHIRPS v2.0",
+      "native_source_resolution": "~5.5km (native)",
+      "analysis_resolution": "250m",
+      "units": "mm",
+      "processing_method": "Rabi sum mean",
+      "resampling_method": "bilinear"
+    }
+  ]
+}

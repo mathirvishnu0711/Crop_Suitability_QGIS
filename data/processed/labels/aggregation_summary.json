@@ -1,0 +1,18 @@
+{
+  "temporary_crop": {
+    "fraction_mean": NaN,
+    "fraction_max": NaN,
+    "cells_with_data": 0
+  },
+  "maize": {
+    "fraction_mean": NaN,
+    "fraction_max": NaN,
+    "cells_with_data": 0,
+    "cells_maize_gt0": 0
+  },
+  "active_cropland": {
+    "fraction_mean": NaN,
+    "fraction_max": NaN,
+    "cells_with_data": 0
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "properties": {
+    "phh2o": {
+      "name": "soil_ph",
+      "scaling_factor": 0.1,
+      "raw_units": "pH \u00d7 10",
+      "converted_units": "pH",
+      "valid_range": [
+        0,
+        14
+      ],
+      "depth": "0-5cm",
+      "statistic": "Q0.5 (median)"
+    },
+    "nitrogen": {
+      "name": "soil_nitrogen",
+      "scaling_factor": 0.01,
+      "raw_units": "cg/kg",
+      "converted_units": "g/kg",
+      "valid_range": [
+        0,
+        10
+      ],
+      "depth": "0-5cm",
+      "statistic": "Q0.5 (median)"
+    },
+    "soc": {
+      "name": "soil_soc",
+      "scaling_factor": 0.1,
+      "raw_units": "dg/kg",
+      "converted_units": "g/kg",
+      "valid_range": [
+        0,
+        100
+      ],
+      "depth": "0-5cm",
+      "statistic": "Q0.5 (median)"
+    },
+    "sand": {
+      "name": "soil_sand",
+      "scaling_factor": 0.1,
+      "raw_units": "g/kg",
+      "converted_units": "%",
+      "valid_range": [
+        0,
+        100
+      ],
+      "depth": "0-5cm",
+      "statistic": "Q0.5 (median)"
+    },
+    "silt": {
+      "name": "soil_silt",
+      "scaling_factor": 0.1,
+      "raw_units": "g/kg",
+      "converted_units": "%",
+      "valid_range": [
+        0,
+        100
+      ],
+      "depth": "0-5cm",
+      "statistic": "Q0.5 (median)"
+    },
+    "clay": {
+      "name": "soil_clay",
+      "scaling_factor": 0.1,
+      "raw_units": "g/kg",
+      "converted_units": "%",
+      "valid_range": [
+        0,
+        100
+      ],
+      "depth": "0-5cm",
+      "statistic": "Q0.5 (median)"
+    },
+    "cec": {
+      "name": "soil_cec",
+      "scaling_factor": 0.1,
+      "raw_units": "mmol/kg",
+      "converted_units": "cmol/kg",
+      "valid_range": [
+        0,
+        200
+      ],
+      "depth": "0-5cm",
+      "statistic": "Q0.5 (median)"
+    },
+    "bdod": {
+      "name": "soil_bulk_density",
+      "scaling_factor": 0.01,
+      "raw_units": "cg/cm\u00b3",
+      "converted_units": "g/cm\u00b3",
+      "valid_range": [
+        0.5,
+        2.0
+      ],
+      "depth": "0-5cm",
+      "statistic": "Q0.5 (median)"
+    }
+  },
+  "statistics": {
+    "soil_ph": {
+      "count": 117610,
+      "missing": 30196,
+      "min": 0.0,
+      "max": 8.0,
+      "mean": 5.468854689227107,
+      "median": 5.0,
+      "std": 1.4019385279468624,
+      "nodata_pct": 20.429481888421307,
+      "valid_pct": 79.57051811157869
+    },
+    "soil_nitrogen": {
+      "count": 117610,
+      "missing": 30196,
+      "min": 0.0,
+      "max": 4.0,
+      "mean": 1.3077289346144034,
+      "median": 1.0,
+      "std": 0.6291847363993702,
+      "nodata_pct": 20.429481888421307,
+      "valid_pct": 79.57051811157869
+    },
+    "soil_soc": {
+      "count": 117610,
+      "missing": 30196,
+      "min": 0.0,
+      "max": 72.0,
+      "mean": 21.185902559306182,
+      "median": 19.0,
+      "std": 9.738861146507022,
+      "nodata_pct": 20.429481888421307,
+      "valid_pct": 79.57051811157869
+    },
+    "soil_sand": {
+      "count": 117610,
+      "missing": 30196,
+      "min": 0.0,
+      "max": 74.0,
+      "mean": 39.95021681829776,
+      "median": 41.0,
+      "std": 10.698541182436314,
+      "nodata_pct": 20.429481888421307,
+      "valid_pct": 79.57051811157869
+    },
+    "soil_silt": {
+      "count": 117610,
+      "missing": 30196,
+      "min": 0.0,
+      "max": 36.0,
+      "mean": 19.198580052716604,
+      "median": 20.0,
+      "std": 6.04149495387419,
+      "nodata_pct": 20.429481888421307,
+      "valid_pct": 79.57051811157869
+    },
+    "soil_clay": {
+      "count": 117610,
+      "missing": 30196,
+      "min": 0.0,
+      "max": 38.0,
+      "mean": 20.418569849502592,
+      "median": 20.0,
+      "std": 6.406418325474738,
+      "nodata_pct": 20.429481888421307,
+      "valid_pct": 79.57051811157869
+    },
+    "soil_cec": {
+      "count": 117610,
+      "missing": 30196,
+      "min": 0.0,
+      "max": 29.0,
+      "mean": 15.651135107558881,
+      "median": 16.0,
+      "std": 5.110153072925678,
+      "nodata_pct": 20.429481888421307,
+      "valid_pct": 79.57051811157869
+    },
+    "soil_bulk_density": {
+      "count": 117610,
+      "missing": 30196,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.9111640166652496,
+      "median": 1.0,
+      "std": 0.284506856507358,
+      "nodata_pct": 20.429481888421307,
+      "valid_pct": 79.57051811157869
+    }
+  }
+}

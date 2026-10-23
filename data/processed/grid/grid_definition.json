@@ -1,0 +1,28 @@
+{
+  "crs": "EPSG:32643",
+  "crs_name": "WGS 84 / UTM Zone 43N",
+  "pixel_width_m": 250.0,
+  "pixel_height_m": 250.0,
+  "origin_x": 680750.0,
+  "origin_y": 1261750.0,
+  "bounds": {
+    "xmin": 680750.0,
+    "ymin": 1130250.0,
+    "xmax": 751000.0,
+    "ymax": 1261750.0
+  },
+  "rows": 526,
+  "columns": 281,
+  "total_pixels": 147806,
+  "affine_transform": [
+    250.0,
+    0.0,
+    680750.0,
+    0.0,
+    -250.0,
+    1261750.0
+  ],
+  "district_cells": 75327,
+  "fully_inside_cells": 74043,
+  "edge_cells": 1284
+}

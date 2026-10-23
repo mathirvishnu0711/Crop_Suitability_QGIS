@@ -1,0 +1,36 @@
+{
+  "phase": "4C",
+  "primary_source": "Phase 4A+ agronomic suitability",
+  "ml_role": "Secondary / experimental maize evidence only",
+  "ml_fusion": "DISABLED",
+  "supported_crops": [
+    "maize",
+    "groundnut",
+    "cotton",
+    "sorghum",
+    "rice",
+    "coconut"
+  ],
+  "rule_components": [
+    "Soil pH",
+    "Rainfall",
+    "Soil Texture",
+    "Slope",
+    "Temperature"
+  ],
+  "rule_completeness": "100% (5/5)",
+  "confidence_categories": [
+    "high",
+    "moderate",
+    "low",
+    "very_low"
+  ],
+  "ml_evidence_categories": [
+    "higher_empirical_support",
+    "some_empirical_support",
+    "low_empirical_support",
+    "minimal_empirical_support"
+  ],
+  "output_path": "C:\\Users\\mathi\\Documents\\Default Project\\crop_suitability_coimbatore\\data\\processed\\recommendations\\crop_recommendations_250m.parquet",
+  "total_cells": 75327
+}

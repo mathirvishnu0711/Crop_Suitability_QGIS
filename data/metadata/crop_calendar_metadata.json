@@ -1,0 +1,17 @@
+{
+  "dataset_name": "Coimbatore Crop Calendar",
+  "category": "crop_calendar",
+  "provider": "Tamil Nadu Agricultural University (TNAU)",
+  "source_url": "https://agritech.tnau.ac.in/",
+  "local_path": "data\\raw\\crop_calendar\\crop_calendar_coimbatore.csv",
+  "format": ".csv",
+  "temporal_resolution": "seasonal",
+  "temporal_start": "2024",
+  "temporal_end": "2024",
+  "spatial_resolution": "district level",
+  "coverage": "Coimbatore District, Tamil Nadu, India",
+  "license": "Academic/Government",
+  "status": "COMPILED",
+  "access_date": "2026-09-13T14:18:29.938918",
+  "notes": "Compiled from TNAU and agricultural recommendations for Coimbatore region."
+}

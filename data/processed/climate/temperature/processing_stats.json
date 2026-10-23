@@ -1,0 +1,326 @@
+[
+  {
+    "var": "tavg",
+    "month": "jan",
+    "file": "temperature_tavg_jan_250m.tif",
+    "min": 12.089009284973145,
+    "max": 27.096647262573242,
+    "mean": 22.84688949584961,
+    "std": 3.1275932788848877
+  },
+  {
+    "var": "tavg",
+    "month": "feb",
+    "file": "temperature_tavg_feb_250m.tif",
+    "min": 13.124547004699707,
+    "max": 28.489091873168945,
+    "mean": 24.565031051635742,
+    "std": 3.3388595581054688
+  },
+  {
+    "var": "tavg",
+    "month": "mar",
+    "file": "temperature_tavg_mar_250m.tif",
+    "min": 14.823537826538086,
+    "max": 30.19985008239746,
+    "mean": 26.46861457824707,
+    "std": 3.42134428024292
+  },
+  {
+    "var": "tavg",
+    "month": "apr",
+    "file": "temperature_tavg_apr_250m.tif",
+    "min": 15.773564338684082,
+    "max": 30.62910270690918,
+    "mean": 27.161340713500977,
+    "std": 3.3212943077087402
+  },
+  {
+    "var": "tavg",
+    "month": "may",
+    "file": "temperature_tavg_may_250m.tif",
+    "min": 16.055849075317383,
+    "max": 29.987163543701172,
+    "mean": 26.670137405395508,
+    "std": 3.0382766723632812
+  },
+  {
+    "var": "tavg",
+    "month": "jun",
+    "file": "temperature_tavg_jun_250m.tif",
+    "min": 14.141824722290039,
+    "max": 28.124191284179688,
+    "mean": 24.723859786987305,
+    "std": 2.9654107093811035
+  },
+  {
+    "var": "tavg",
+    "month": "jul",
+    "file": "temperature_tavg_jul_250m.tif",
+    "min": 13.337821006774902,
+    "max": 27.100936889648438,
+    "mean": 23.825735092163086,
+    "std": 2.88535475730896
+  },
+  {
+    "var": "tavg",
+    "month": "aug",
+    "file": "temperature_tavg_aug_250m.tif",
+    "min": 13.649734497070312,
+    "max": 27.275390625,
+    "mean": 24.065174102783203,
+    "std": 2.894989013671875
+  },
+  {
+    "var": "tavg",
+    "month": "sep",
+    "file": "temperature_tavg_sep_250m.tif",
+    "min": 13.746438980102539,
+    "max": 27.466724395751953,
+    "mean": 24.39744758605957,
+    "std": 2.9471707344055176
+  },
+  {
+    "var": "tavg",
+    "month": "oct",
+    "file": "temperature_tavg_oct_250m.tif",
+    "min": 13.86353874206543,
+    "max": 27.016952514648438,
+    "mean": 24.20476722717285,
+    "std": 2.8831686973571777
+  },
+  {
+    "var": "tavg",
+    "month": "nov",
+    "file": "temperature_tavg_nov_250m.tif",
+    "min": 13.019009590148926,
+    "max": 26.88435173034668,
+    "mean": 23.38091278076172,
+    "std": 2.907193183898926
+  },
+  {
+    "var": "tavg",
+    "month": "dec",
+    "file": "temperature_tavg_dec_250m.tif",
+    "min": 12.389276504516602,
+    "max": 26.502870559692383,
+    "mean": 22.63029670715332,
+    "std": 2.9381189346313477
+  },
+  {
+    "var": "tmin",
+    "month": "jan",
+    "file": "temperature_tmin_jan_250m.tif",
+    "min": 5.172157287597656,
+    "max": 22.11663055419922,
+    "mean": 17.336862564086914,
+    "std": 3.168077230453491
+  },
+  {
+    "var": "tmin",
+    "month": "feb",
+    "file": "temperature_tmin_feb_250m.tif",
+    "min": 6.268091678619385,
+    "max": 23.118127822875977,
+    "mean": 18.577693939208984,
+    "std": 3.2330493927001953
+  },
+  {
+    "var": "tmin",
+    "month": "mar",
+    "file": "temperature_tmin_mar_250m.tif",
+    "min": 8.25417423248291,
+    "max": 24.64350700378418,
+    "mean": 20.31007194519043,
+    "std": 3.193862199783325
+  },
+  {
+    "var": "tmin",
+    "month": "apr",
+    "file": "temperature_tmin_apr_250m.tif",
+    "min": 9.970712661743164,
+    "max": 25.34551239013672,
+    "mean": 21.62643051147461,
+    "std": 3.0936102867126465
+  },
+  {
+    "var": "tmin",
+    "month": "may",
+    "file": "temperature_tmin_may_250m.tif",
+    "min": 10.875574111938477,
+    "max": 24.629108428955078,
+    "mean": 21.52994728088379,
+    "std": 2.7965962886810303
+  },
+  {
+    "var": "tmin",
+    "month": "jun",
+    "file": "temperature_tmin_jun_250m.tif",
+    "min": 10.650758743286133,
+    "max": 23.12832260131836,
+    "mean": 20.450782775878906,
+    "std": 2.5816848278045654
+  },
+  {
+    "var": "tmin",
+    "month": "jul",
+    "file": "temperature_tmin_jul_250m.tif",
+    "min": 10.477859497070312,
+    "max": 22.41350555419922,
+    "mean": 19.870197296142578,
+    "std": 2.4657416343688965
+  },
+  {
+    "var": "tmin",
+    "month": "aug",
+    "file": "temperature_tmin_aug_250m.tif",
+    "min": 10.37989330291748,
+    "max": 22.645771026611328,
+    "mean": 20.006629943847656,
+    "std": 2.5195517539978027
+  },
+  {
+    "var": "tmin",
+    "month": "sep",
+    "file": "temperature_tmin_sep_250m.tif",
+    "min": 9.856313705444336,
+    "max": 23.049575805664062,
+    "mean": 20.010290145874023,
+    "std": 2.6116888523101807
+  },
+  {
+    "var": "tmin",
+    "month": "oct",
+    "file": "temperature_tmin_oct_250m.tif",
+    "min": 9.632880210876465,
+    "max": 23.152814865112305,
+    "mean": 19.986839294433594,
+    "std": 2.6865575313568115
+  },
+  {
+    "var": "tmin",
+    "month": "nov",
+    "file": "temperature_tmin_nov_250m.tif",
+    "min": 8.13293743133545,
+    "max": 22.99964714050293,
+    "mean": 19.23453140258789,
+    "std": 2.859144449234009
+  },
+  {
+    "var": "tmin",
+    "month": "dec",
+    "file": "temperature_tmin_dec_250m.tif",
+    "min": 6.231836795806885,
+    "max": 22.173561096191406,
+    "mean": 17.872438430786133,
+    "std": 2.988309144973755
+  },
+  {
+    "var": "tmax",
+    "month": "jan",
+    "file": "temperature_tmax_jan_250m.tif",
+    "min": 18.983020782470703,
+    "max": 32.075016021728516,
+    "mean": 28.356407165527344,
+    "std": 3.1630094051361084
+  },
+  {
+    "var": "tmax",
+    "month": "feb",
+    "file": "temperature_tmax_feb_250m.tif",
+    "min": 19.958175659179688,
+    "max": 34.528316497802734,
+    "mean": 30.55343246459961,
+    "std": 3.5448265075683594
+  },
+  {
+    "var": "tmax",
+    "month": "mar",
+    "file": "temperature_tmax_mar_250m.tif",
+    "min": 21.404138565063477,
+    "max": 36.9483757019043,
+    "mean": 32.62725067138672,
+    "std": 3.7543487548828125
+  },
+  {
+    "var": "tmax",
+    "month": "apr",
+    "file": "temperature_tmax_apr_250m.tif",
+    "min": 21.57657241821289,
+    "max": 37.05772018432617,
+    "mean": 32.695980072021484,
+    "std": 3.6166505813598633
+  },
+  {
+    "var": "tmax",
+    "month": "may",
+    "file": "temperature_tmax_may_250m.tif",
+    "min": 21.213520050048828,
+    "max": 35.82169723510742,
+    "mean": 31.810155868530273,
+    "std": 3.3376388549804688
+  },
+  {
+    "var": "tmax",
+    "month": "jun",
+    "file": "temperature_tmax_jun_250m.tif",
+    "min": 17.625375747680664,
+    "max": 33.249473571777344,
+    "mean": 28.99728775024414,
+    "std": 3.4003193378448486
+  },
+  {
+    "var": "tmax",
+    "month": "jul",
+    "file": "temperature_tmax_jul_250m.tif",
+    "min": 16.186351776123047,
+    "max": 31.89797592163086,
+    "mean": 27.78202247619629,
+    "std": 3.360497236251831
+  },
+  {
+    "var": "tmax",
+    "month": "aug",
+    "file": "temperature_tmax_aug_250m.tif",
+    "min": 16.88945770263672,
+    "max": 32.19723892211914,
+    "mean": 28.12346839904785,
+    "std": 3.3377952575683594
+  },
+  {
+    "var": "tmax",
+    "month": "sep",
+    "file": "temperature_tmax_sep_250m.tif",
+    "min": 17.629688262939453,
+    "max": 32.799705505371094,
+    "mean": 28.784774780273438,
+    "std": 3.3674426078796387
+  },
+  {
+    "var": "tmax",
+    "month": "oct",
+    "file": "temperature_tmax_oct_250m.tif",
+    "min": 18.097410202026367,
+    "max": 31.785348892211914,
+    "mean": 28.422483444213867,
+    "std": 3.1347298622131348
+  },
+  {
+    "var": "tmax",
+    "month": "nov",
+    "file": "temperature_tmax_nov_250m.tif",
+    "min": 17.92410659790039,
+    "max": 30.78057098388672,
+    "mean": 27.527362823486328,
+    "std": 3.0035293102264404
+  },
+  {
+    "var": "tmax",
+    "month": "dec",
+    "file": "temperature_tmax_dec_250m.tif",
+    "min": 18.509782791137695,
+    "max": 30.825448989868164,
+    "mean": 27.388362884521484,
+    "std": 2.956164836883545
+  }
+]

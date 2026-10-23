@@ -1,0 +1,15 @@
+{
+  "official_maize_area_ha": 18578.0,
+  "official_source": "TN DES 2024-25",
+  "worldcereal_method1_cells": 831,
+  "worldcereal_method1_ha": 5193.75,
+  "worldcereal_method2_ha": 223.53671264648438,
+  "worldcereal_method3_cells": 84,
+  "worldcereal_method3_ha": 525.0,
+  "difference_method1_pct": -72.04354612983099,
+  "difference_method2_pct": -98.79676653759024,
+  "difference_method3_pct": -97.17407686510927,
+  "year_mismatch": "WorldCereal=2021, Official=2024-25",
+  "season_mismatch": "WorldCereal=tc-maize-second (May-Oct), Official=annual",
+  "notes": "Official statistics include all maize seasons; WorldCereal captures second season only"
+}

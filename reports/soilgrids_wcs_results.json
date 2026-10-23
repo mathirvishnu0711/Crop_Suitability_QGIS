@@ -1,0 +1,39 @@
+{
+  "date": "2026-09-13T14:57:21.435762",
+  "method": "WCS with BBOX",
+  "downloaded": {},
+  "errors": [
+    {
+      "property": "phh2o",
+      "error": "HTTP 404"
+    },
+    {
+      "property": "nitrogen",
+      "error": "HTTP 404"
+    },
+    {
+      "property": "soc",
+      "error": "HTTP 404"
+    },
+    {
+      "property": "sand",
+      "error": "HTTP 404"
+    },
+    {
+      "property": "silt",
+      "error": "HTTP 404"
+    },
+    {
+      "property": "clay",
+      "error": "HTTP 404"
+    },
+    {
+      "property": "cec",
+      "error": "HTTP 404"
+    },
+    {
+      "property": "bdod",
+      "error": "HTTP 404"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "coimbatore_dem_fixed.tif",
+  "source": "AWS Terrain Tiles (resampled to square pixels)",
+  "crs": "EPSG:4326",
+  "resolution_deg": 0.002037,
+  "resolution_m": 222.0,
+  "size": [
+    256,
+    583
+  ],
+  "bounds": [
+    76.6474,
+    10.2087,
+    77.169,
+    11.3968
+  ],
+  "statistics": {
+    "min": 44.0,
+    "max": 2525.0,
+    "mean": 1806.2,
+    "median": 1880.0,
+    "std": 451.6
+  },
+  "fix_applied": "Resampled to square pixels"
+}

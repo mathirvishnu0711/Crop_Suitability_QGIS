@@ -1,0 +1,37 @@
+crop,parameter,optimal_min,optimal_max,acceptable_min,acceptable_max,unit,requirement_type,source,source_url,source_date,geographic_scope,notes,confidence
+maize,soil_ph,6.0,7.0,5.5,7.5,pH,continuous,TNAU Agritech Portal / FAO Ecocrop,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu / Global,Well-drained loamy soils preferred.,High
+maize,rainfall_annual,600.0,900.0,400.0,1200.0,mm,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Requires adequate moisture during flowering and grain filling.,High
+maize,soil_sand,35.0,60.0,20.0,75.0,%,continuous,TNAU Agritech Portal (Loam / Sandy Loam),https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Sandy loam to loam texture preferred for aeration.,Medium
+maize,soil_clay,15.0,30.0,10.0,40.0,%,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Moderate clay for moisture retention without waterlogging.,Medium
+maize,slope,0.0,5.0,0.0,15.0,degrees,continuous,ICAR Soil and Water Conservation Guidelines,https://icar.org.in/,2023-01-01,India,Gentle slopes prevent erosion and water stagnation.,High
+maize,temperature_growing_season,18.0,33.0,10.0,47.0,degC,continuous,FAO Ecocrop / TNAU Agrometeorology,https://ecocrop.fao.org/,2024-01-01,Global / Tamil Nadu,"Kharif: Jun-Sep mean. Germination 18-20C, flowering heat-sensitive, grain fill reduced >35C.",High
+groundnut,soil_ph,6.0,6.5,5.5,7.0,pH,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,"Sandy loam soils, sensitive to extreme acidity/alkalinity.",High
+groundnut,rainfall_annual,500.0,800.0,350.0,1000.0,mm,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Well-distributed rainfall; sensitive to waterlogging during pegging.,High
+groundnut,soil_sand,50.0,75.0,30.0,85.0,%,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Light textured soils essential for pod penetration and pegging.,High
+groundnut,soil_clay,10.0,20.0,5.0,30.0,%,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Low clay content to prevent soil crusting.,Medium
+groundnut,slope,0.0,3.0,0.0,10.0,degrees,continuous,ICAR Guidelines,https://icar.org.in/,2023-01-01,India,Flat to gently undulating terrain.,High
+groundnut,temperature_growing_season,20.0,30.0,10.0,45.0,degC,continuous,FAO Ecocrop / ICRISAT / TNAU,https://ecocrop.fao.org/,2024-01-01,Global / Tamil Nadu,"Kharif: Jun-Sep mean. Flowering/peg formation most heat-sensitive; yield reduction >33C.",High
+cotton,soil_ph,7.0,8.0,6.0,8.5,pH,continuous,TNAU Agritech Portal / CICR Nagpur,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu / India,Prefers neutral to moderately alkaline black cotton soils (Vertisols).,High
+cotton,rainfall_annual,700.0,1100.0,500.0,1400.0,mm,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Dry sunny weather during maturation and boll opening.,High
+cotton,soil_sand,20.0,45.0,10.0,60.0,%,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Loam to clay loam/vertisols.,Medium
+cotton,soil_clay,30.0,50.0,20.0,60.0,%,continuous,TNAU Agritech Portal (Black cotton soils),https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,High water holding capacity required for deep-rooting cotton.,High
+cotton,slope,0.0,4.0,0.0,12.0,degrees,continuous,ICAR Guidelines,https://icar.org.in/,2023-01-01,India,Flat plains preferred.,High
+cotton,temperature_growing_season,22.0,32.0,10.0,36.0,degC,continuous,FAO Ecocrop / ICAR / CLIMEX,https://ecocrop.fao.org/,2024-01-01,Global / India,"Kharif: Jun-Oct mean. Germination min 16C; flowering/boll dev 27-32C; >40C causes boll shedding.",High
+sorghum,soil_ph,6.0,7.5,5.5,8.5,pH,continuous,TNAU Agritech Portal / IIMR Hyderabad,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu / India,"Highly adaptable, tolerant to moderate alkalinity.",High
+sorghum,rainfall_annual,450.0,750.0,300.0,1000.0,mm,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Drought-hardy crop suited for semi-arid rainfed conditions.,High
+sorghum,soil_sand,30.0,60.0,15.0,75.0,%,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Loamy to sandy loam soils.,Medium
+sorghum,soil_clay,15.0,35.0,10.0,45.0,%,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Can grow well on heavier soils too.,Medium
+sorghum,slope,0.0,6.0,0.0,15.0,degrees,continuous,ICAR Guidelines,https://icar.org.in/,2023-01-01,India,Tolerant of moderate slopes in rainfed drylands.,High
+sorghum,temperature_growing_season,25.0,34.0,8.0,40.0,degC,continuous,FAO Ecocrop / ICRISAT (Prasad et al. 2015),https://ecocrop.fao.org/,2024-01-01,Global / India,"Kharif: Jul-Oct mean. Floret dev/anthesis most heat-sensitive; >37C floret fertility 0%.",High
+rice,soil_ph,5.5,6.5,4.5,7.5,pH,continuous,TNAU Agritech Portal / IRRI,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu / Global,Prefers slightly acidic to neutral soils; tolerates submergence.,High
+rice,rainfall_annual,1000.0,1500.0,800.0,2000.0,mm,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,High water requirement; requires assured irrigation in Coimbatore.,High
+rice,soil_sand,15.0,40.0,5.0,55.0,%,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Clay loam to clay to reduce percolation losses.,High
+rice,soil_clay,30.0,55.0,20.0,70.0,%,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,High clay content and puddling capability required.,High
+rice,slope,0.0,2.0,0.0,5.0,degrees,continuous,ICAR Guidelines,https://icar.org.in/,2023-01-01,India,Nearly flat land essential for water ponding and paddy cultivation.,High
+rice,temperature_growing_season,20.0,35.0,12.0,38.0,degC,continuous,FAO Ecocrop / IRRI / TNAU,https://ecocrop.fao.org/,2024-01-01,Global / Tamil Nadu,"Kharif/Samba: Aug-Nov mean. Flowering sterility >35C or <17C; grain fill 20-25C.",High
+coconut,soil_ph,6.0,7.0,5.0,8.0,pH,continuous,TNAU Agritech Portal / CPCRI Kasaragod,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu / India,"Deep sandy loam, alluvial or laterite soils with good drainage.",High
+coconut,rainfall_annual,1200.0,2000.0,900.0,3000.0,mm,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Well-distributed rainfall or irrigation; highly sensitive to prolonged drought.,High
+coconut,soil_sand,40.0,70.0,25.0,85.0,%,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Sandy loam / coastal alluvial soils.,Medium
+coconut,soil_clay,15.0,30.0,10.0,40.0,%,continuous,TNAU Agritech Portal,https://agritech.tnau.ac.in/,2024-01-01,Tamil Nadu,Sufficient clay for moisture retention without water stagnation.,Medium
+coconut,slope,0.0,5.0,0.0,15.0,degrees,continuous,ICAR Guidelines,https://icar.org.in/,2023-01-01,India,Gentle slopes with excellent internal drainage.,High
+coconut,temperature_growing_season,22.0,32.0,15.0,38.0,degC,continuous,CPCRI (ICAR) / TNAU / Hebbar et al. 2020,https://www.cpcri.gov.in/,2024-01-01,Tamil Nadu / India,"Perennial: annual mean. Ideal 27C; pollen germination 23.5-29.5C; yield reduces <21C.",High
